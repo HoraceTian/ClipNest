@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 剪屿官方网站
+    url: https://clipnest.horace-space.com
+    about: 查看产品介绍与官方信息。
+  - name: 官方下载与版本信息
+    url: https://clipnest.horace-space.com/#download
+    about: 根据 Mac 芯片选择正式安装包。
+  - name: 常见问题
+    url: https://clipnest.horace-space.com/#faq
+    about: 安装、权限、OCR 与数据保存的常见问题。

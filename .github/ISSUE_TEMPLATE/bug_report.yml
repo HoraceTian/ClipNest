@@ -1,0 +1,99 @@
+name: 报告 Bug
+description: 告诉我们哪里没有按预期工作，帮助复现与改进。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量用普通示例内容复现。
+        **此 Issue 公开可见**。请勿上传聊天正文、历史数据库、账号、密码、令牌、私钥、内部网址或未经检查的日志。截图与诊断附件均为可选。
+        提交前可以搜索已有 Issue，并在应用中检查更新。
+  - type: input
+    id: app-version
+    attributes:
+      label: 剪屿版本
+      description: 在“关于剪屿”或设置中查看；有构建号时请一并填写。
+      placeholder: 例如 0.15.3（44）
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS 版本
+      description: Apple 菜单 → 关于本机。
+      placeholder: 例如 macOS 15.7.3
+    validations:
+      required: true
+  - type: dropdown
+    id: chip
+    attributes:
+      label: 芯片类型
+      options:
+        - Apple Silicon（M 系列）
+        - Intel
+        - 不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 出现问题的功能
+      options:
+        - 普通单条直接粘贴
+        - 仅复制／格式回放
+        - 快速浮窗／搜索／预览
+        - 队列／后台快捷操作
+        - 图片识别／图片文字搜索
+        - 工具箱
+        - 历史／收藏／常用位／同步
+        - 安装／权限／更新
+        - 外观／其他问题
+    validations:
+      required: true
+  - type: input
+    id: target-app
+    attributes:
+      label: 相关软件与版本
+      description: 粘贴问题请填写目标软件和输入位置类型，避免填写真实聊天对象、内部地址或正文。
+      placeholder: 例如 某软件 版本号，聊天输入框／搜索框／文档编辑区
+  - type: dropdown
+    id: manual-paste
+    attributes:
+      label: 同一输入框手动按 ⌘V 的结果
+      description: 仅粘贴问题需要填写。先选择剪屿记录，再回到同一个输入框手动粘贴。
+      options:
+        - 不适用
+        - 手动 ⌘V 可以粘贴，只有直接粘贴失败
+        - 手动 ⌘V 也无法粘贴
+        - 尚未测试
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 从打开软件到出现问题，写出尽量简短的步骤；注明内容是纯文本、富文本、图片还是文件。
+      placeholder: |
+        1. 在……中准备普通测试文字
+        2. 复制后唤起剪屿，选择……
+        3. 执行……后出现问题
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+      placeholder: 你希望完成什么？
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+      description: 可附界面提示的准确文字，以及是每次发生还是偶尔发生。
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 截图、诊断与补充信息（可选）
+      description: 附件请先检查和脱敏。不要上传完整历史库、钥匙串、签名凭据或公司内部资料。诊断开启后重现一次，再停止导出即可。
+      placeholder: 可补充重启后是否仍发生、只影响某种格式等信息。

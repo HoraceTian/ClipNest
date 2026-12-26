@@ -1,0 +1,33 @@
+name: 提出功能建议
+description: 从你的实际使用场景出发，让剪屿更顺手。
+title: "[建议] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎分享想法。请用示例描述场景，避免上传个人或公司敏感资料。
+        建议会作为产品改进参考，不代表已确定开发排期。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你想解决什么问题？
+      description: 描述使用场景、希望完成的事，以及当前遇到的阻力。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你期望怎样使用？
+      description: 可以写理想的操作步骤、界面入口或结果。
+    validations:
+      required: true
+  - type: textarea
+    id: current-workaround
+    attributes:
+      label: 当前如何处理？（可选）
+      description: 现有替代方法、额外步骤或需要切换的工具。
+  - type: textarea
+    id: examples
+    attributes:
+      label: 示例与补充（可选）
+      description: 可附脱敏后的示意图、使用频率或类似体验的参考链接。
